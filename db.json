@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse",
+      "price": 7500,
+      "category": "electronics",
+      "createdAt": "2024-12-01T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "description": "RGB mechanical keyboard",
+      "price": 32000,
+      "category": "electronics",
+      "createdAt": "2024-12-02T11:30:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Office Chair",
+      "description": "Comfortable chair with lumbar support",
+      "price": 68000,
+      "category": "furniture",
+      "createdAt": "2024-12-03T14:15:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Desk Lamp",
+      "description": "LED lamp with adjustable brightness",
+      "price": 12000,
+      "category": "lighting",
+      "createdAt": "2024-12-04T08:45:00Z"
+    },
+    {
+      "id": 5,
+      "name": "USB-C Hub",
+      "description": "Multiport adapter with HDMI",
+      "price": 15500,
+      "category": "electronics",
+      "createdAt": "2024-12-05T10:20:00Z"
+    }
+  ]
+}
